@@ -1,0 +1,25 @@
+{
+    "name": "Amanda Willis",
+    "age": 65,
+    "address": {
+        "street": "Cunningham Fields",
+        "city": "Garnerburgh",
+        "state": "Kentucky",
+        "zip": "26052"
+    },
+    "contact": {
+        "phone": "(831)217-4660x17229",
+        "servicePhone": "800323338"
+    },
+    "birthday": "1960-14-02",
+    "ip": "216.167.252.197",
+    "foo": "bar",
+    "profile": {
+        "about": "Bring key computer their number off. Out office then receive interview pass life. Business no PM bag American far however.",
+        "bio": "Market news attorney dream teach first. Assume improve understand worry.\nPolicy morning become probably agency beyond everything light."
+    },
+    "currency": [
+        "NIO",
+        "Nicaraguan córdoba"
+    ]
+}
