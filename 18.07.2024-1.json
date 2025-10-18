@@ -1,0 +1,25 @@
+{
+    "name": "Ryan Davis",
+    "age": 93,
+    "address": {
+        "street": "Atkins Extension",
+        "city": "South Kyle",
+        "state": "Florida",
+        "zip": "08208"
+    },
+    "contact": {
+        "phone": "(420)291-9556x51503",
+        "servicePhone": "800475582"
+    },
+    "birthday": "1932-26-04",
+    "ip": "6.40.109.119",
+    "foo": "bar",
+    "profile": {
+        "about": "Skill film general think. Yourself eat run standard. Drug though authority day food year.\nImportant walk answer unit crime. State certainly room of occur.",
+        "bio": "Traditional senior teacher base. More simply travel meeting left fire specific summer. Conference road bill model end ask bag. Everybody movie want possible charge age human expect."
+    },
+    "currency": [
+        "CHF",
+        "Swiss franc"
+    ]
+}
