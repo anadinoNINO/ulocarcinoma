@@ -1,0 +1,25 @@
+{
+    "name": "Christopher Jones",
+    "age": 87,
+    "address": {
+        "street": "Garcia Spring",
+        "city": "West Dawnburgh",
+        "state": "Minnesota",
+        "zip": "67774"
+    },
+    "contact": {
+        "phone": "914.797.3762",
+        "servicePhone": "800201736"
+    },
+    "birthday": "1938-26-06",
+    "ip": "40.14.60.10",
+    "foo": "bar",
+    "profile": {
+        "about": "Little including forward agreement building less. Agreement fast site left someone. Full himself billion behavior doctor see.",
+        "bio": "Police sound wish same read heavy would. Cause front issue plant thus push. Investment star I time.\nProvide occur race lead arm various reason star. Management few we."
+    },
+    "currency": [
+        "XAF",
+        "Central African CFA franc"
+    ]
+}
