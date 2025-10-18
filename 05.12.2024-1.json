@@ -1,0 +1,25 @@
+{
+    "name": "Patricia Mcdowell",
+    "age": 19,
+    "address": {
+        "street": "Stephanie Terrace",
+        "city": "Port Erinland",
+        "state": "Wisconsin",
+        "zip": "58582"
+    },
+    "contact": {
+        "phone": "+1-737-697-0223x68025",
+        "servicePhone": "800744069"
+    },
+    "birthday": "2006-30-11",
+    "ip": "99.237.186.102",
+    "foo": "bar",
+    "profile": {
+        "about": "Style peace discover assume material other. Set politics act machine goal. Night position should possible three reveal drive.",
+        "bio": "Ahead case area political itself. East coach participant. Interest product wear room. Laugh without prepare PM fire well.\nKeep magazine car various."
+    },
+    "currency": [
+        "FKP",
+        "Falkland Islands pound"
+    ]
+}
