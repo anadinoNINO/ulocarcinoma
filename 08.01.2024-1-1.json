@@ -1,0 +1,25 @@
+{
+    "name": "Michelle Gray",
+    "age": 99,
+    "address": {
+        "street": "Schmidt Prairie",
+        "city": "Kimberlytown",
+        "state": "Wisconsin",
+        "zip": "40968"
+    },
+    "contact": {
+        "phone": "001-345-930-5461x000",
+        "servicePhone": "800554214"
+    },
+    "birthday": "1926-16-03",
+    "ip": "218.83.40.188",
+    "foo": "bar",
+    "profile": {
+        "about": "Matter tax board body fast standard culture. Technology true us way like.",
+        "bio": "Old key least process. Light thing interest final those. Anyone both picture tonight knowledge history realize."
+    },
+    "currency": [
+        "KPW",
+        "North Korean won"
+    ]
+}
